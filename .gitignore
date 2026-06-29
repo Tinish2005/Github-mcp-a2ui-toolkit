@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Lock files
+uv.lock
+
+# Version files
+.python-version
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
